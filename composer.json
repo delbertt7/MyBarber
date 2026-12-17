@@ -1,0 +1,27 @@
+{
+  "name": "barberqueue/barberqueue",
+  "description": "BarberQueue Web Push notifications",
+  "type": "project",
+  "require": {
+    "php": ">=8.2",
+    "guzzlehttp/guzzle": "^7.9",
+    "minishlink/web-push": "^11.0",
+    "php-http/guzzle7-adapter": "^1.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "BarberQueue\\": "src/"
+    }
+  },
+  "config": {
+    "sort-packages": true,
+    "allow-plugins": {
+      "php-http/discovery": true
+    }
+  },
+  "scripts": {
+    "test": "@php tests/notification-service.php",
+    "push:worker": "@php bin/push-worker.php",
+    "push:generate-vapid": "@php bin/generate-vapid.php"
+  }
+}

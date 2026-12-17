@@ -1,0 +1,7 @@
+/storage/*.sqlite
+/storage/*.sqlite-*
+/storage/*.key
+/.env
+/vendor/
+/storage/*.log
+/.vscode/

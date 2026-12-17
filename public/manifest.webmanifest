@@ -1,0 +1,17 @@
+{
+  "name": "BarberQueue",
+  "short_name": "BarberQueue",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#171614",
+  "theme_color": "#171614",
+  "icons": [
+    {
+      "src": "/assets/logo.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

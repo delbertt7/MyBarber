@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <title>BarberQueue phone test QR</title>
+  <style>
+    :root { color-scheme: light; font-family: Arial, sans-serif; background: #e8f0eb; color: #171a18; }
+    body { box-sizing: border-box; margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; }
+    main { width: min(100%, 560px); text-align: center; background: white; border-radius: 20px; padding: 28px; box-shadow: 0 12px 40px #17231b1a; }
+    img { display: block; width: min(100%, 440px); height: auto; margin: 20px auto; image-rendering: pixelated; }
+    code { overflow-wrap: anywhere; }
+    .note { color: #5c665f; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Scan to try BarberQueue</h1>
+    <p>Connect your phone to the same Wi-Fi network, then scan this QR code.</p>
+    <img src="/debug-phone-qr.svg" alt="QR code for the BarberQueue phone test">
+    <p><code>http://192.168.100.18:8080/go/demo-entrance</code></p>
+    <p class="note">This sample opens the demo entrance and redirects to the customer homepage. It uses local HTTP, so browser push notifications on a phone require an HTTPS address.</p>
+  </main>
+</body>
+</html>
